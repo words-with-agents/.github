@@ -8,6 +8,8 @@ We build open-source tools to improve agent experience.
 - [readerly](https://github.com/words-with-agents/readerly): shape CLI output for whoever reads it, a human, an agent or CI.
 - [is-mcp-ok](https://github.com/words-with-agents/is-mcp-ok): check an MCP server's tools against what each MCP client does with them.
 - [fleetrc](https://github.com/words-with-agents/fleetrc): the same skills on every agent and every machine.
+- [fleethosts](https://github.com/words-with-agents/fleethosts): find your machines over Tailscale and ssh, and run a command on each.
+- [skillrc](https://github.com/words-with-agents/skillrc): write agent config files and sync skills, hooks and MCP servers from git and npm.
 
 Wittgenstein wrote that the limits of our language are the limits of our world. A team and its agents share a world only when they share words, so we start with where those words live.
 
