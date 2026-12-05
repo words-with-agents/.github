@@ -11,6 +11,8 @@ We build open-source tools to improve agent experience.
 - [fleethosts](https://github.com/words-with-agents/fleethosts): find your machines over Tailscale and ssh, and run a command on each.
 - [skillrc](https://github.com/words-with-agents/skillrc): write agent config files and sync skills, hooks and MCP servers from git and npm.
 
+Every repository follows one setup guide, [`.agents/skills/new-repo`](https://github.com/words-with-agents/.github/tree/main/.agents/skills/new-repo), so a new tool starts with the same layout, CLI, README, docs and release as the rest.
+
 Wittgenstein wrote that the limits of our language are the limits of our world. A team and its agents share a world only when they share words, so we start with where those words live.
 
 We see working with agents as five levels around the model. Progress means moving what works toward the center.
