@@ -47,7 +47,7 @@ Write down what you repeat as a rule or memory, at level 4. Once it holds up, tu
 
 ## Load less context
 
-Rules, skills, memory, and attached tools take up context even when you do not need them. The agent already reads the work itself, so keep level 4 for what the work cannot say, like a project's goal or tone.
+Rules, skills, memory, and attached tools take up context even when you do not need them. The agent already reads the work itself, so keep level 4 for what the work cannot say, like a project's goal or tone. Give each area one skill that shows one description and hides the rest, as in the [skill pack guide](https://github.com/words-with-agents/skills/blob/main/docs/skill-packs.md).
 
 ## Define clear atoms
 
