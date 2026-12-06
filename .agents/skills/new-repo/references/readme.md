@@ -4,7 +4,7 @@
 
 Start from [../templates/README.md](../templates/README.md). Its order is fixed, so a reader who knows one org README can find their way in any other:
 
-1. **Title.** The logo beside the name: `<h1><img src=".github/assets/logo.svg" alt="" height="28"> <name></h1>`. Maxi asked for the logo in every README and docs site. fleethosts, skillrc and is-mcp-ok use this form. Three repos use a banner and two a wordmark, and which one wins is still Maxi's choice, so use the logo and name until the guide says otherwise.
+1. **Title.** The logo beside the name: `<h1><img src=".github/assets/logo.svg" alt="" height="28"> <name></h1>`. Maxi asked for the logo in every README and docs site. fleethosts, skillrc and is-mcp-ok use this form. Maxi chose this form for every repo on 6 Dec 2026 (Q-636), so repos with a banner or a wordmark move to it.
 2. **Badges**, inside `<!-- automd:comark-badges packages=<name> -->`: npm version, monthly downloads, CI on `pkg-pr-new.yml`, and the MIT license. On the next line, outside the automd block, a docs badge with the domain as its value.
 3. **One paragraph** naming the reader's problem and what the tool does about it. Write it as an outcome ("Tells a coding agent what deleting each thing on the disk really frees"), with no feature list. Maxi's README requests start from the user's problem and how the tool solves it.
 4. **A link row**: `[Docs] · [Installation] · …the main guide pages… · [For agents]`. Every link points at the docs site, never at `docs/content/*.md` on GitHub.
@@ -24,6 +24,7 @@ Rules:
 
 - `.github/assets/logo.svg` and `.github/assets/favicon.svg`. The docs site copies both from there at build time, and the T3 Code project uses the favicon, so the README, the site and T3 Code always show the same mark.
 - Use the shape fleethosts, skillrc and whatfrees share: a `viewBox="0 0 32 32"`, flat paths with no gradients or shadows, an ink class `.i` (`#1c1c1a`, dark `#ececea`) and at most one accent block `.a`, and a `<title>` with the name. The dark colors come from `@media (prefers-color-scheme: dark)` inside the SVG, so one file works on GitHub, npm and the docs in both themes.
+- **Each tool has its own accent color**, one no other tool uses, so the marks tell apart in a row of favicons. Cobalt is the org's color, so no tool uses it.
 - The mark shows what the tool works on (hosts as a row of hulls, skills as a sail, freed space as an opened ring) and contains no letters. It has to read at 16 px.
 - Make three options as prototypes and let Maxi pick one before committing.
 

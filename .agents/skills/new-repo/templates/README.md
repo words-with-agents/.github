@@ -9,11 +9,11 @@
 
 <!-- /automd -->
 
-[![docs](https://comark-ui.onmax.me/badge.svg?label=docs&value=<name>.loadsheet.dev)](https://<name>.loadsheet.dev)
+[![docs](https://comark-ui.onmax.me/badge.svg?label=docs&value=<name>.wordswithagents.com)](https://<name>.wordswithagents.com)
 
 <One paragraph: the reader's problem, and what <name> does about it.>
 
-[Docs](https://<name>.loadsheet.dev) · [Installation](https://<name>.loadsheet.dev/guide/installation) · <[Main page](https://<name>.loadsheet.dev/guide/<page>)> · [For agents](https://<name>.loadsheet.dev/guide/agents)
+[Docs](https://<name>.wordswithagents.com) · [Installation](https://<name>.wordswithagents.com/guide/installation) · <[Main page](https://<name>.wordswithagents.com/guide/<page>)> · [For agents](https://<name>.wordswithagents.com/guide/agents)
 
 ## Install
 

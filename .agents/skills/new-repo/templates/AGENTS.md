@@ -1,6 +1,6 @@
 # <name>
 
-<What the package does and for whom, in two or three sentences. Name each entry and the file it starts from. `docs/` is the docs site (<name>.loadsheet.dev), a separate Nuxt app on ViteHub Docs.>
+<What the package does and for whom, in two or three sentences. Name each entry and the file it starts from. `docs/` is the docs site (<name>.wordswithagents.com), a separate Nuxt app on ViteHub Docs.>
 
 ## Rules
 

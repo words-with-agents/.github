@@ -25,7 +25,8 @@ doctor.config.json knip.jsonc package.json pnpm-lock.yaml pnpm-workspace.yaml ts
 - `"type": "module"`, ESM only, `"sideEffects": false`, and `exports` with `types` and `default` for each subpath, plus `./package.json`.
 - `"files": ["dist"]`. Add `"skills"` when the package ships an agent skill.
 - `"bin": { "<name>": "./dist/cli.mjs" }` for a CLI.
-- `"homepage": "https://<name>.loadsheet.dev"`, `"author": "onmax"`, `"license": "MIT"`, and `repository` and `bugs` pointing at `words-with-agents/<name>`.
+- `"homepage": "https://<name>.wordswithagents.com"`, `"author": "onmax"`, `"license": "MIT"`, and `repository` and `bugs` pointing at `words-with-agents/<name>`.
+- `LICENSE` is MIT with `Copyright (c) <year> onmax`, the same holder as `author`.
 - `"publishConfig": { "access": "public", "provenance": true }`. Provenance links each version on npm to the CI run that built it.
 - `"engines": { "node": ">=22.20.0" }` and `"packageManager": "pnpm@<the version the other repos pin>"`. `.node-version` names the Node that CI and local runs use.
 - The scripts, with these names, because CI, the Babysitter and agents call them by name:

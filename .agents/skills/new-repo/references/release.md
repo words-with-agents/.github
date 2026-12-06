@@ -29,7 +29,7 @@ Copy `.github/workflows/` from fleethosts. Every action is pinned to a commit SH
 | Environment             | `npm`                                                     | The trusted publisher is bound to it                                    |
 | GitHub apps             | Pullfrog, the Babysitter, Cloudflare Workers Builds       | Review, merging when checks pass, and the docs deploy                   |
 | Topics                  | 5 to 15 words people search for                           | npm and GitHub search                                                   |
-| Description and website | The README's one line, and `https://<name>.loadsheet.dev` |                                                                         |
+| Description and website | The README's one line, and `https://<name>.wordswithagents.com` |                                                                         |
 
 Set them with `gh api -X PATCH repos/words-with-agents/<name> -f squash_merge_commit_title=PR_TITLE -F allow_merge_commit=false -F allow_rebase_merge=false -F delete_branch_on_merge=true`, then check with `gh api repos/words-with-agents/<name> --jq '{allow_squash_merge, allow_merge_commit, allow_rebase_merge, delete_branch_on_merge, squash_merge_commit_title}'`.
 

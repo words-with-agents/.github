@@ -1,6 +1,8 @@
 # Docs site
 
-Every tool has a docs site on ViteHub Docs at `https://<name>.loadsheet.dev`. Copy `docs/` from whatfrees and rename `whatfrees` everywhere in it. glosslint is the reference for what the pages say.
+Every tool has a docs site on ViteHub Docs at `https://<name>.wordswithagents.com`. Copy `docs/` from whatfrees and rename `whatfrees` everywhere in it. glosslint is the reference for what the pages say.
+
+Tools published before 6 Dec 2026 still serve their docs from `<name>.loadsheet.dev`. Moving each one to `wordswithagents.com` and redirecting the old address is separate work tracked in [issue 6](https://github.com/words-with-agents/.github/issues/6); a new tool starts on `wordswithagents.com`, and this guide changes no DNS or live site.
 
 ## The app
 
@@ -13,7 +15,7 @@ Every tool has a docs site on ViteHub Docs at `https://<name>.loadsheet.dev`. Co
   - `socials` with the npmx package link and `@_onmax on X`;
   - `seoAudit: 'error'`, so a page without a title or description fails the build.
 - `vitehub` sets `name: '<name>-docs'`, D1 and KV on Cloudflare (SQLite and memory locally), and `console: true`, so Maxi can leave comments on any page through the ViteHub Console.
-- `nitro.cloudflare.wrangler` sets the custom-domain route for `<name>.loadsheet.dev`, `workers_dev: false`, and the Console's public key as a var.
+- `nitro.cloudflare.wrangler` sets the custom-domain route for `<name>.wordswithagents.com`, `workers_dev: false`, and the Console's public key as a var.
 - `dev` runs on a fixed port that no other org repo uses. Run `rg -n 'nuxt dev --port' */docs/package.json` across the org checkouts to see which ports are taken.
 
 ## Pages
@@ -40,4 +42,4 @@ content/reference/api.md     every export
 - Install the Cloudflare GitHub app on the new repo first. The org's app grant lists repositories one by one, and a missing grant means Workers Builds never sees a push.
 - Create the `<name>-docs` D1 database and KV namespace, and put their IDs in `nuxt.config.ts`.
 - Link the site in the ViteHub Console. Then `check_app` lists the `comments.*` operations.
-- Done when `https://<name>.loadsheet.dev` serves the latest main, the Console shows the app, and `pnpm check:doctor` passes with 0 warnings.
+- Done when `https://<name>.wordswithagents.com` serves the latest main, the Console shows the app, and `pnpm check:doctor` passes with 0 warnings.

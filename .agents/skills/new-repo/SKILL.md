@@ -28,7 +28,7 @@ When this skill and a reference repo disagree, follow this skill and list the di
    Done when both files render at 16 px and 28 px.
 5. **README and AGENTS.md.** Start from [templates/README.md](templates/README.md) and [templates/AGENTS.md](templates/AGENTS.md). The rules are in [references/readme.md](references/readme.md).
    Done when the README has 600 words or fewer, every link in it resolves, and `pnpm lint:words` passes.
-6. **Docs.** Build `docs/` and deploy it to `<name>.loadsheet.dev`: [references/docs.md](references/docs.md).
+6. **Docs.** Build `docs/` and deploy it to `<name>.wordswithagents.com`: [references/docs.md](references/docs.md).
    Done when the site is live, the Console is linked, and `pnpm check:doctor` passes with 0 warnings.
 7. **CI, release and repo settings.** Follow [references/release.md](references/release.md).
    Done when `pnpm ready` passes, CI is green on main, the repo settings match the table there, and `0.0.1` is on npm with provenance from the release workflow.
