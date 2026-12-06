@@ -2,7 +2,7 @@
 
 ## README
 
-Start from [../templates/README.md](../templates/README.md). Its order is fixed, so a reader who knows one org README can find their way in any other:
+Start from [templates/README.md](templates/README.md). Its order is fixed, so a reader who knows one org README can find their way in any other:
 
 1. **Title.** The logo beside the name: `<h1><img src=".github/assets/logo.svg" alt="" height="28"> <name></h1>`. Maxi asked for the logo in every README and docs site. fleethosts, skillrc and is-mcp-ok use this form. Maxi chose this form for every repo on 6 Dec 2026 (Q-636), so repos with a banner or a wordmark move to it.
 2. **Badges**, inside `<!-- automd:comark-badges packages=<name> -->`: npm version, monthly downloads, CI on `pkg-pr-new.yml`, and the MIT license. On the next line, outside the automd block, a docs badge with the domain as its value.
@@ -30,7 +30,7 @@ Rules:
 
 ## AGENTS.md
 
-Start from [../templates/AGENTS.md](../templates/AGENTS.md). Every org repo uses the same four parts:
+Start from [templates/AGENTS.md](templates/AGENTS.md). Every org repo uses the same four parts:
 
 - **Rules**: the invariants a change must keep, each with its reason.
 - **Easy to break**: the traps in this code a newcomer would hit, each with where it lives.
