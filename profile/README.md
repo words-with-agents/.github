@@ -9,6 +9,7 @@ We build open-source tools to improve agent experience.
 - [is-mcp-ok](https://github.com/words-with-agents/is-mcp-ok): check an MCP server's tools against what each MCP client does with them.
 - [fleetrc](https://github.com/words-with-agents/fleetrc): the same skills on every agent and every machine.
 - [fleethosts](https://github.com/words-with-agents/fleethosts): find your machines over Tailscale and ssh, and run a command on each.
+- [fleetjobs](https://github.com/words-with-agents/fleetjobs): run your agents' builds and tests on whichever machine finishes them first.
 - [skillrc](https://github.com/words-with-agents/skillrc): write agent config files and sync skills, hooks and MCP servers from git and npm.
 
 Every repository follows one setup guide, [`.agents/new-repo.md`](https://github.com/words-with-agents/.github/blob/main/.agents/new-repo.md), so a new tool starts with the same layout, CLI, README, docs and release as the rest.
