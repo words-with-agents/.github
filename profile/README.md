@@ -12,6 +12,8 @@ We build open-source tools to improve agent experience.
 - [fleetjobs](https://github.com/words-with-agents/fleetjobs): run your agents' builds and tests on whichever machine finishes them first.
 - [skillrc](https://github.com/words-with-agents/skillrc): write agent config files and sync skills, hooks and MCP servers from git and npm.
 
+Every repository follows one setup guide, [`.agents/new-repo.md`](https://github.com/words-with-agents/.github/blob/main/.agents/new-repo.md), so a new tool starts with the same layout, CLI, README, docs and release as the rest.
+
 Wittgenstein wrote that the limits of our language are the limits of our world. A team and its agents share a world only when they share words, so we start with where those words live.
 
 We see working with agents as five levels around the model. Progress means moving what works toward the center.
