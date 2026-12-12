@@ -4,6 +4,7 @@ We build open-source tools to improve agent experience.
 
 - [loadsheet](https://github.com/words-with-agents/loadsheet): inspect, weigh and diagnose your coding agents' context.
 - [vite-doctor](https://github.com/words-with-agents/vite-doctor): catch the AI slop your agents ship.
+- [hookreply](https://github.com/words-with-agents/hookreply) lets one hook command work across five coding agents.
 - [glosslint](https://github.com/words-with-agents/glosslint): lint product terms in code, docs and agent instructions.
 - [readerly](https://github.com/words-with-agents/readerly): shape CLI output for whoever reads it, a human, an agent or CI.
 - [is-mcp-ok](https://github.com/words-with-agents/is-mcp-ok): check an MCP server's tools against what each MCP client does with them.
