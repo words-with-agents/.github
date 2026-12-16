@@ -1,5 +1,7 @@
 # Words With Agents
 
+Plain principles for working with AI agents.
+
 We build open-source tools to improve agent experience.
 
 - [loadsheet](https://github.com/words-with-agents/loadsheet): inspect, weigh and diagnose your coding agents' context.
